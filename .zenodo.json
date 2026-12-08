@@ -1,0 +1,33 @@
+{
+  "title": "AI PIs: Can 500 Simulated Agents Predict Real Engagement? Pre-registered study protocol (v1.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Pre-registered protocol (version 1.0) for a field study and simulation testing whether a 500-agent LLM social simulation (Hook Lab) predicts real engagement with AI-drafted, human-approved replies on X, and whether simulated agents behave like real people on six pre-specified behaviours. Introduces AI PIs (Artificial Intelligence Performance Indexes), a loop-engineering framework for measuring AI-written outreach.</p><p>This version fixes the hypotheses, measures, analysis plan, pass marks and kill criteria before any outcome is analysed. It includes the frozen pre-registration with Amendment v1.1, the tested analysis pipeline with synthetic validation, and the simulation protocol. Results will be added in version 2.</p>",
+  "creators": [
+    {
+      "name": "Sarin, Taj",
+      "affiliation": "Tempus Innovation Corp."
+    }
+  ],
+  "keywords": [
+    "AI performance indexes",
+    "LLM agents",
+    "social simulation",
+    "sim-to-real",
+    "pre-registration",
+    "X"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0-protocol",
+  "publication_date": "2026-12-08",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AstroTaj91/ai-pi-sim2real",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Results pending. Code MIT; text, figures and aggregate data CC BY 4.0."
+}

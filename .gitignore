@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+simulation/aipi-pilot/runs/
+simulation/aipi-pilot/private/
+simulation/aipi-pilot/state/

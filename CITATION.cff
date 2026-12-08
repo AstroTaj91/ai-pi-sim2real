@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AI PIs: Can 500 Simulated Agents Predict Real Engagement? Pre-registered study protocol"
+type: software
+authors:
+  - family-names: Sarin
+    given-names: Taj
+    affiliation: Tempus Innovation Corp.
+version: 1.0-protocol
+date-released: 2026-12-08
+license: MIT
+keywords:
+  - AI performance indexes
+  - LLM agents
+  - social simulation
+  - sim-to-real
+  - X (Twitter)
+  - pre-registration
+repository-code: "https://github.com/AstroTaj91/ai-pi-sim2real"

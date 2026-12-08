@@ -1,0 +1,61 @@
+# AI PI pilot: the 6 replies posted Dec 8 2026 (UTC).
+# Each seed holds ONLY the target post's visible context and our reply text.
+# Never put views, likes, replies, reposts, author engagement, sentiment or response times here.
+# The target texts below are short paraphrases of what the post showed; paste the exact text in if you have it.
+
+# PUBLIC COPY: target handles and post descriptions are removed under the paper's data policy.
+# The operator fills them in locally from the target post IDs before running.
+
+settings:
+  rounds: 24
+  seeds:
+  - 11
+  - 22
+  - 33
+  - 44
+  - 55
+  cost_cap_usd: 20
+  stop_if_non_english_over: 0.2
+replies:
+- reply_id: '2130139859075637342'
+  target_post_id: '2130096038220550608'
+  target: (target account, filled locally)
+  target_context: (author type and media, filled locally)
+  target_text: (short description of the target post, filled locally; not released under the data policy)
+  reply_text: Blocking a star's glare well enough to see what's orbiting it is the hardest trick in astronomy. Huge day for direct imaging.
+  angle: Insight
+- reply_id: '2130139937647599991'
+  target_post_id: '2130082974087438604'
+  target: (target account, filled locally)
+  target_context: (author type and media, filled locally)
+  target_text: (short description of the target post, filled locally; not released under the data policy)
+  reply_text: Webb's whole iconic shot fitting inside Roman's little red square is the best explanation of a survey telescope I've seen.
+  angle: Visual
+- reply_id: '2130140082938212583'
+  target_post_id: '2130007557691572320'
+  target: (target account, filled locally)
+  target_context: (author type and media, filled locally)
+  target_text: (short description of the target post, filled locally; not released under the data policy)
+  reply_text: Going from furnace to boring in two versions is the real flex. Boring reentry is what makes daily reuse possible.
+  angle: Insight
+- reply_id: '2130140194607345766'
+  target_post_id: '2129990275615576481'
+  target: (target account, filled locally)
+  target_context: (author type and media, filled locally)
+  target_text: (short description of the target post, filled locally; not released under the data policy)
+  reply_text: Launching your competitor's constellation is the ultimate confidence move. Orbit is a shipping business now.
+  angle: One-liner
+- reply_id: '2130140353852588075'
+  target_post_id: '2130017394873840005'
+  target: (target account, filled locally)
+  target_context: (author type and media, filled locally)
+  target_text: (short description of the target post, filled locally; not released under the data policy)
+  reply_text: Miami makes sense. Flat grid, no snow, and endless tourists who'd rather not park. Perfect training ground.
+  angle: One-liner
+- reply_id: '2130140455551775145'
+  target_post_id: '2130017393024098463'
+  target: (target account, filled locally)
+  target_context: (author type and media, filled locally)
+  target_text: (short description of the target post, filled locally; not released under the data policy)
+  reply_text: Launch cadence is now limited by people who can run a console under pressure, not just hardware. Love seeing this called out.
+  angle: Insight

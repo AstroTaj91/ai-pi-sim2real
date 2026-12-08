@@ -1,0 +1,293 @@
+{
+  "synthetic": true,
+  "counts": {
+    "n_field_total": 100,
+    "n_excluded_no_24h_data": 2,
+    "excluded_reply_ids": [
+      "SYN_0033",
+      "SYN_0053"
+    ],
+    "n_excluded_outside_check_window": 4,
+    "outside_check_window_reply_ids": [
+      "SYN_0006",
+      "SYN_0075",
+      "SYN_0090",
+      "SYN_0091"
+    ],
+    "n_excluded_no_valid_check_time": 0,
+    "no_valid_check_time_reply_ids": [],
+    "check_window_h": [
+      22.0,
+      26.0
+    ],
+    "n_included_without_sim_rows": 0,
+    "n_analysed": 94,
+    "n_sim_seeds_per_reply_median": 5.0,
+    "n_replies_not_5_seeds": 0,
+    "not_5_seeds_reply_ids": [],
+    "n_clusters": 32,
+    "thread_rows_dropped_rank_gt20": {
+      "real": 165,
+      "sim": 825
+    }
+  },
+  "warnings": [],
+  "bootstrap": {
+    "n_boot": 10000,
+    "seed": 20261208,
+    "scheme": "cluster bootstrap over target_post_id"
+  },
+  "definitions": {
+    "engagement": "likes + 5*replies + reposts",
+    "likes_only": "likes",
+    "sim_engagement": "median over seeds of sim_likes + 5*sim_replies + sim_reposts"
+  },
+  "H1": {
+    "engagement": {
+      "rho": 0.23685924413191786,
+      "ci95": [
+        0.07219429630147668,
+        0.4029816402672296
+      ],
+      "n": 94,
+      "n_clusters": 32,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "bootstrap": "cluster (target post)",
+      "pass": true,
+      "rho_ge_0_3": false
+    },
+    "likes_only": {
+      "rho": 0.2257768122804836,
+      "ci95": [
+        0.08723314830890683,
+        0.3643122987251577
+      ],
+      "n": 94,
+      "n_clusters": 32,
+      "n_boot": 10000,
+      "seed": 20261208,
+      "bootstrap": "cluster (target post)",
+      "pass": true,
+      "rho_ge_0_3": false
+    },
+    "smallest_effect_of_interest": 0.3,
+    "rule": "pass if cluster-bootstrap 95% lower bound of rho > 0; rho >= 0.3 is a descriptive flag"
+  },
+  "H2_C3": {
+    "rho_resid_vs_sim": 0.22620767893566004,
+    "ci95": [
+      0.04146905186993181,
+      0.41508925325443247
+    ],
+    "n": 94,
+    "n_clusters": 32,
+    "coef_intercept": -5.887881722134133,
+    "coef_log1p_target_views": 0.8711346652424048,
+    "coef_target_age_h": 0.007064902953598869,
+    "r2": 0.29388288106188276,
+    "n_boot": 10000,
+    "seed": 20261208,
+    "bootstrap": "cluster (target post)"
+  },
+  "baseline": {
+    "baseline_rho": 0.3465571258981711,
+    "baseline_ci95": [
+      0.07703583209571786,
+      0.5211904700456226
+    ],
+    "sim_rho": 0.23685924413191786,
+    "rho_diff_sim_minus_baseline": -0.10969788176625325,
+    "diff_ci95": [
+      -0.3311469715986566,
+      0.22032762854587704
+    ],
+    "sim_beats_baseline": false,
+    "n": 94,
+    "n_clusters": 32,
+    "baseline": "5-fold CV x20 OLS of log1p(real engagement) on word count and lexicon sentiment",
+    "cv_refit_in_bootstrap": true,
+    "cv_seed": 20261209
+  },
+  "H3": {
+    "test": "Mann-Whitney U, one-sided (early > late)",
+    "split_h": 0.5,
+    "n_early": 14,
+    "n_late": 80,
+    "median_views_early": 679.0,
+    "median_views_late": 885.5,
+    "status": "evaluated",
+    "U": 488.0,
+    "p": 0.7793360479722673
+  },
+  "C4": {
+    "median_field": {
+      "Insight": 32.0,
+      "Visual": 48.0,
+      "One-liner": 42.5,
+      "Math": 22.0
+    },
+    "median_sim": {
+      "Insight": 13.0,
+      "Visual": 19.5,
+      "One-liner": 13.5,
+      "Math": 9.5
+    },
+    "rank_field": {
+      "Insight": 3.0,
+      "Visual": 1.0,
+      "One-liner": 2.0,
+      "Math": 4.0
+    },
+    "rank_sim": {
+      "Insight": 3.0,
+      "Visual": 1.0,
+      "One-liner": 2.0,
+      "Math": 4.0
+    },
+    "n_per_angle": {
+      "Insight": 26,
+      "Visual": 26,
+      "One-liner": 24,
+      "Math": 18
+    },
+    "kendall_tau": 1.0,
+    "kendall_p": 0.08333333333333333
+  },
+  "H4": {
+    "field_mean_rate": 0.02926005444452967,
+    "sim_mean_rate": 0.03345957446808511,
+    "ratio_sim_over_field": 1.143523998956214,
+    "n_field": 94,
+    "n_field_zero_views_dropped": 0,
+    "n_sim_rows": 470,
+    "n_agents": 500
+  },
+  "fidelity": {
+    "ks": {
+      "status": "evaluated",
+      "ks": 0.11242424242424243,
+      "pass": true,
+      "n_real": 660,
+      "n_sim": 3300,
+      "n_real_rows_dropped_rank_gt20": 165,
+      "n_sim_rows_dropped_rank_gt20": 825,
+      "note": "per-reply engagement in threads = likes + 5*replies (no reposts column); reply_rank <= 20 only"
+    },
+    "first_response_time": {
+      "status": "evaluated",
+      "median_sim": 20.0,
+      "median_field": 26.9,
+      "ratio": 0.7434944237918216,
+      "pass": true,
+      "n_field": 86,
+      "n_field_no_response": 8,
+      "n_sim": 470,
+      "n_sim_no_response": 0
+    },
+    "sentiment_chi2": {
+      "status": "evaluated",
+      "tvd": 0.0606060606060606,
+      "chi2": 5.224981660450564,
+      "p": 0.0733516096223737,
+      "dof": 2,
+      "counts_real": [
+        229.0,
+        337.0,
+        94.0
+      ],
+      "counts_sim_per_seed": [
+        269.0,
+        308.6,
+        82.4
+      ],
+      "categories": [
+        "Positive",
+        "Neutral",
+        "Negative"
+      ],
+      "n_real_labelled": 660.0,
+      "n_sim_labelled_per_seed": 660.0,
+      "n_seeds_per_post_min": 5,
+      "n_seeds_per_post_max": 5,
+      "enough_labelled": true,
+      "pass": true,
+      "n_real_rows_dropped_rank_gt20": 165,
+      "n_sim_rows_dropped_rank_gt20": 825,
+      "note": "pass = TVD < 0.15 and >= 50 labelled replies per arm (sim: per-seed-averaged count); chi-square p is descriptive"
+    },
+    "diversity": {
+      "status": "evaluated",
+      "embed_spread": {
+        "ratio": 0.9410665976296119,
+        "n_posts": 33,
+        "pass": true
+      },
+      "distinct2": {
+        "ratio": 0.9423697732054365,
+        "n_posts": 33,
+        "pass": true
+      },
+      "pass": true
+    },
+    "blind": {
+      "status": "evaluated",
+      "accuracy": 0.525,
+      "k": 105,
+      "n": 200,
+      "ci95_item_bootstrap": [
+        0.465,
+        0.58
+      ],
+      "wilson95_judgement_level": [
+        0.4559739601468475,
+        0.5930837735342891
+      ],
+      "n_boot": 10000,
+      "seed": 20261208,
+      "pass": true,
+      "n_items": 40,
+      "n_real_items": 20,
+      "n_sim_items": 20,
+      "real_item_share": 0.5,
+      "item_balance_ok": true,
+      "warnings": [],
+      "n_raters": 5,
+      "note": "pass if upper 95% bound (bootstrap over items) <= 0.65; Wilson CI over raw judgements is shown for reference only"
+    }
+  },
+  "kill_flags": {
+    "C2_killed": false,
+    "C3_killed": false,
+    "baseline_not_beaten": true,
+    "rule": "C2 killed if H1 CI includes 0 (lower bound <= 0); C3 killed if residual rho <= 0 or its CI includes 0; baseline_not_beaten if the rho-difference CI is not above 0"
+  },
+  "verdict": {
+    "behaviours": {
+      "B1_ks": true,
+      "B2_first_response_time": true,
+      "B3_sentiment_tone": true,
+      "B4_diversity": true,
+      "B5_blind_test": true,
+      "B6_H1_lower_bound_gt_0": true
+    },
+    "n_pass": 6,
+    "n_total": 6,
+    "n_evaluable": 6,
+    "not_evaluable_behaviours": [],
+    "n_analysed": 94,
+    "rule": "not evaluable if < 30 analysed replies or < 4 evaluable behaviours; else pass if at least 4 of 6 behaviours pass",
+    "overall": "pass",
+    "overall_pass": true
+  },
+  "captions": {
+    "fig1": "SYNTHETIC DATA. Hook Lab median simulated engagement vs real 24 h engagement per reply (n=94, 32 target posts; axes show engagement+1, log scale). Spearman rank correlation rho=0.24, cluster-bootstrap 95% CI [0.07, 0.40]; likes-only rho=0.23.",
+    "fig2": "SYNTHETIC DATA. Per-reply engagement (likes + 5*replies) in the first 20 replies per thread, real vs Hook Lab; KS distance=0.11 (pass < 0.2).",
+    "fig3": "SYNTHETIC DATA. ECDF of time to first response; sim/real median ratio=0.74 (pass 0.5 to 2).",
+    "fig4": "SYNTHETIC DATA. Sentiment shares in threads, real vs Hook Lab (sim counts averaged per seed); total variation distance=0.061 (pass < 0.15 with >= 50 labelled replies per arm).",
+    "fig5": "SYNTHETIC DATA. Diversity per target thread, real vs Hook Lab; dashed line = equal. Ratios: embed_spread 0.94, distinct2 0.94 (pass >= 0.8).",
+    "fig6": "SYNTHETIC DATA. Blind-test accuracy 0.53 with item-bootstrap 95% CI [0.47, 0.58] (200 guesses on 40 items); chance = 0.5, pass if the upper bound <= 0.65.",
+    "fig7": "SYNTHETIC DATA. Rank of angle by median engagement (1 = highest), field vs Hook Lab; Kendall tau=1.00 over 4 angles; tied medians share a rank."
+  },
+  "figure_layout_checks": "not run"
+}
