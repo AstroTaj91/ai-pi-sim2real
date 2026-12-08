@@ -17,3 +17,8 @@ keywords:
   - X (Twitter)
   - pre-registration
 repository-code: "https://github.com/AstroTaj91/ai-pi-sim2real"
+doi: "10.5281/zenodo.24968617"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24968618"
+    description: "Protocol preprint v1.0"

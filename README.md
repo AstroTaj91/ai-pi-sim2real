@@ -1,5 +1,7 @@
 # AI PIs: Can 500 Simulated Agents Predict Real Engagement?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968617.svg)](https://doi.org/10.5281/zenodo.24968617)
+
 Taj Sarin, Tempus Innovation Corp.
 
 This repository holds the paper, pre-registration, analysis code, simulation protocol and measurement tools for a study of **AI PIs (Artificial Intelligence Performance Indexes)**: a loop-engineering framework for measuring the performance of AI-written outreach.
@@ -57,4 +59,6 @@ Code: MIT (see `LICENSE`). Text, figures and data: CC BY 4.0. Hook Lab is built 
 
 ## Cite
 
-See `CITATION.cff`. The Zenodo DOI is added here once the record is published.
+Sarin, T. (2026). *AI PIs: Can 500 Simulated Agents Predict Real Engagement? Pre-registered study protocol (v1.0)*. Zenodo. https://doi.org/10.5281/zenodo.24968618
+
+All versions: https://doi.org/10.5281/zenodo.24968617. See also `CITATION.cff`.
